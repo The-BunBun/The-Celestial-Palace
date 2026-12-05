@@ -3,12 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>✨ Royal Sanctuary ✨</title>
+  <title>The Celestial Palace</title>
   <!-- Importing dreamy, romantic fonts from Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<!-- Magical Unlock Overlay -->
+<div id="unlock-overlay">
+  <div class="door left-door"></div>
+  <div class="door right-door"></div>
+  
+  <div class="lock-container" id="unlock-btn" title="Click to Unlock">
+    <!-- Custom Golden Heart Padlock & Key SVG -->
+    <div class="lock-stage">
+      <!-- Heart Padlock -->
+      <svg class="heart-padlock-svg" viewBox="0 0 200 220" width="170" height="190">
+        <defs>
+          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFF3B0"/>
+            <stop offset="45%" stop-color="#D4AF37"/>
+            <stop offset="100%" stop-color="#75601E"/>
+          </linearGradient>
+          <linearGradient id="rubyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#E0115F"/>
+            <stop offset="100%" stop-color="#6B051C"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Padlock Shackle (Top Loop - pops up when unlocked) -->
+        <path class="padlock-shackle" d="M 65 85 L 65 50 A 35 35 0 0 1 135 50 L 135 85" 
+              fill="none" stroke="url(#goldGrad)" stroke-width="14" stroke-linecap="round"/>
+
+        <!-- Golden Heart Body -->
+        <path d="M 100 198 C 100 198 22 145 22 92 C 22 60 48 45 72 45 C 88 45 96 55 100 65 C 104 55 112 45 128 45 C 152 45 178 60 178 92 C 178 145 100 198 100 198 Z" 
+              fill="url(#goldGrad)" stroke="#FFF3B0" stroke-width="2.5"/>
+
+        <!-- Inner Crimson Ruby Trim -->
+        <path d="M 100 183 C 100 183 36 138 36 93 C 36 69 55 58 73 58 C 86 58 95 66 100 75 C 105 66 114 58 127 58 C 145 58 164 69 164 93 C 164 138 100 183 100 183 Z" 
+              fill="url(#rubyGrad)" stroke="#F3E5AB" stroke-width="1.5"/>
+
+        <!-- Dark Keyhole -->
+        <circle cx="100" cy="108" r="10" fill="#1A090D" stroke="#D4AF37" stroke-width="2"/>
+        <path d="M 94 114 L 106 114 L 110 142 L 90 142 Z" fill="#1A090D" stroke="#D4AF37" stroke-width="2"/>
+      </svg>
+
+      <!-- Ornate Golden Key -->
+      <!-- Ornate Golden Key (Corrected Direction) -->
+      <svg class="royal-key-svg" viewBox="0 0 160 80" width="145" height="75">
+        <defs>
+          <linearGradient id="keyGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFF8CC"/>
+            <stop offset="50%" stop-color="#D4AF37"/>
+            <stop offset="100%" stop-color="#8A6E1C"/>
+          </linearGradient>
+        </defs>
+        <!-- Key Teeth (Now on the left, entering first) -->
+        <path d="M 22 40 L 22 54 L 29 54 L 29 46 L 35 46 L 35 56 L 42 56 L 42 40 Z" fill="url(#keyGold)"/>
+        <!-- Key Shaft -->
+        <rect x="20" y="33" width="85" height="7" rx="3" fill="url(#keyGold)"/>
+        <!-- Key Bow (Heart-shaped handle on the right) -->
+        <path d="M 122 40 C 122 22 146 14 146 31 C 146 42 122 56 122 56 C 122 56 98 42 98 31 C 98 14 122 22 122 40 Z" 
+              fill="none" stroke="url(#keyGold)" stroke-width="6"/>
+        <circle cx="122" cy="36" r="18" fill="none" stroke="url(#keyGold)" stroke-width="4"/>
+      </svg>
+    </div>
+
+    <p class="unlock-text">Click to Use the Key</p>
+  </div>
+</div>
 
   <!-- Floating Sparkles Header -->
   <div class="header-banner">
@@ -19,22 +83,15 @@
     <!-- Main Title Card -->
     <header class="royal-card">
       <h1>The Celestial Palace</h1>
-      <p class="subtitle">A digital diary, cabinet of curiosities, and secret clubhouse for besties.</p>
+      <p class="subtitle">A digital diary, cabinet of curiosities, and royal getaway.</p>
     </header>
-
-    <!-- Navigation Menu (Your Subpages) -->
-    <nav class="nav-menu">
-      <a href="index.html" class="royal-btn">Home 🏰</a>
-      <a href="secret.html" class="royal-btn">Secret Diary 📖</a>
-      <a href="curiosities.html" class="royal-btn">Weird Museum 🗝️</a>
-    </nav>
 
     <!-- Main Content Section -->
     <main class="royal-card">
       <h2>👑 Welcome, Visitor</h2>
       <p>You have unlocked the gateway to my dreamworld. Grab a cup of tea, turn on some soft music, and explore the corners of my mind.</p>
       <div class="rose-divider">🌹 ✨ 🌹</div>
-      <p><em>"quotetbd"</em></p>
+      <p><em>"Veni, Vidi, Vici"</em></p>
 
       <div class="rose-divider">🌹 ✨ 🌹</div>
 
@@ -52,22 +109,114 @@
       </a>
 
       <div class="music-box">
-      <p style="margin: 0 0 10px 0; font-family: 'Cinzel', serif; color: var(--deep-rose); font-size: 0.95rem;">
-        🎶 Play my Heart's Melody 🎶
-      </p>
-      
-      <!-- Notice we added id="bg-music" -->
-      <audio id="bg-music" controls></audio>
-      
-      <!-- Optional: Shows the name of the song currently playing! -->
-      <div id="now-playing" style="font-size: 0.8rem; margin-top: 5px; font-style: italic; color: #7A6265;"></div>
+        <p style="margin: 0 0 10px 0; font-family: 'Cinzel', serif; color: var(--deep-rose); font-size: 0.95rem;">
+          🎶 Play my Heart's Melody 🎶
+        </p>
+        
+        <!-- Hidden audio engine -->
+        <audio id="bg-music"></audio>
+        
+        <!-- Custom Control Panel -->
+        <div class="royal-audio-player">
+          <!-- Custom Image/GIF Play Button -->
+          <button id="play-btn" class="royal-control-btn" title="Play/Pause">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/079/697/651/small_2x/golden-3d-play-media-button-with-embossed-metallic-texture-for-player-ui-png.png" alt="Play" style="height: 35px; width: auto;">
+          </button>
+          
+          <!-- Skip Track Button -->
+          <button id="skip-btn" class="royal-control-btn" title="Skip Track">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/079/697/869/small_2x/golden-3d-skip-forward-next-icon-with-embossed-metallic-texture-for-ui-png.png" alt="Skip Track" style="height: 30px; width: auto;">
+          </button>
+          
+          <!-- Progress Bar -->
+          <input type="range" id="progress-bar" value="0" max="100" step="0.1">
+        </div>
+        
+        <div id="now-playing" style="font-size: 0.8rem; margin-top: 5px; font-style: italic; color: #7A6265;"></div>
+      </div>
+
+<!-- THE ROYAL TEA SALON -->
+<section class="tea-bar-box">
+  <h3>🫖 The Royal Tea Bar</h3>
+  <p class="subtitle" style="font-size: 0.9rem; margin-bottom: 15px;">
+    Use the magic teapot to brew a fresh cup before exploring the palace!
+  </p>
+
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVJZkii9n5z5i3oOVKK8hO3o8FgpOoOawiGZVGz2l5XlykW1z08ZQTo7Torl4A3Geacf2RlKA6j2GO9SvS_gsS8CP1ImA_QIUzjygDNxdA7XmP3hIddOTSsiecyUVZ1ZG8dRIlEsSR44I/s1600/slipii40.gif" alt="The Magic Teapot!">
+
+  <!-- Step 1: Choose Tea Blend -->
+  <div class="tea-step">
+    <span class="tea-label">1. Choose your blend:</span>
+    <div class="tea-options" id="tea-blends">
+      <button type="button" class="tea-chip active" data-color="#E87A90" data-name="Rose Petal Hibiscus" data-vibe="A rich and romantic blend. Perhaps you feel like exploring the Rose Palace...">🌹 Rose Hibiscus</button>
+      <button type="button" class="tea-chip" data-color="#F3C65F" data-name="Golden Honey Chamomile" data-vibe="A warm sunny blend. Perhaps you feel like exploring the Gossamer Court...">🌼 Chamomile Gold</button>
+      <button type="button" class="tea-chip" data-color="#B5653B" data-name="Celestial Earl Grey" data-vibe="A velvety blend fit for midnight stargazing. Perhaps you feel like exploring the Reverie Tower...">✨ Earl Grey</button>
+      <button type="button" class="tea-chip" data-color="#F7C5CC" data-name="Strawberry Vanilla Cloud" data-vibe="A fresh, dreamy blend. Perhaps you feel like exploring the Porcelain Realm...">🍓 Strawberry Cream</button>
     </div>
+  </div>
+
+  <!-- Step 2: Choose Garnish -->
+  <div class="tea-step">
+    <span class="tea-label">2. Add a royal garnish:</span>
+    <div class="tea-options" id="tea-garnishes">
+      <button type="button" class="tea-chip active" data-garnish="🌹" data-garnish-name="Edible Rosebuds">🌹 Rosebuds</button>
+      <button type="button" class="tea-chip" data-garnish="🍯" data-garnish-name="Golden Nectar">🍯 Honey Drizzle</button>
+      <button type="button" class="tea-chip" data-garnish="🤍" data-garnish-name="Sparkling Sugar Cube">🤍 Sugar Cube</button>
+      <button type="button" class="tea-chip" data-garnish="✨" data-garnish-name="Starlight Dust">✨ Starlight Dust</button>
+    </div>
+  </div>
+
+  <!-- Brew Button -->
+  <button type="button" id="brew-btn" class="royal-btn" style="margin-top: 10px; cursor: pointer; font-family: 'Cinzel', serif;">
+    Brew My Cup
+  </button>
+
+  <!-- Teacup Display Area -->
+  <div class="teacup-stage">
+    <div class="steam-container" id="tea-steam">
+      <span>~</span><span>~</span><span>~</span>
+    </div>
+    
+    <!-- Cute CSS Porcelain Teacup -->
+    <div class="porcelain-cup">
+      <div class="tea-liquid" id="tea-liquid">
+        <span class="floating-garnish" id="floating-garnish">🌹</span>
+      </div>
+      <div class="cup-handle"></div>
+    </div>
+    <div class="porcelain-saucer"></div>
+
+    <p id="tea-result" class="tea-result-text">
+      Pick your blend &amp; click "Brew My Cup"!
+    </p>
+    <p>
+      A Royal Tip: If you can't press the brew button, make sure you actively selected your blend and your garnish. Otherwise, the tea pot will assume you are still aren't sure and will refuse to make a cup!
+    </p>
+  </div>
+</section>
+
     </main>
   </div>
+
+<!-- Navigation Menu (Your Subpages) -->
+<nav class="nav-menu">
+  <a href="index.html" class="royal-btn">Home 🏰</a>
+  <a href="sanctum.html" class="royal-btn">Sanctum of Silents</a>
+  <a href="porcelain.html" class="royal-btn">The Porcelain Realm</a>
+  <a href="rose.html" class="royal-btn">The Rose Wing</a>
+  <a href="pearl.html" class="royal-btn">The Pearl Wing</a>
+  <a href="reverie.html" class="royal-btn">The Reverie Tower</a>
+  <a href="nerithian.html" class="royal-btn">The Nerithian Dimension</a>
+  <a href="gossamer.html" class="royal-btn">The Gossamer Court</a>
+  <a href="alonia.html" class="royal-btn">The Castle of Alonia</a>
+  <a href="ambrosia.html" class="royal-btn">The Ambrosia Realm</a>
+  <a href="knight.html" class="royal-btn">Sir Knight's Castle</a>
+  <a href="jester.html" class="royal-btn">The Royal Jester's Corner</a>
+</nav>
 
   <footer>
     <p>Feel free to smell the roses 💖</p>
   </footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
