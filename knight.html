@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sir Knight's Castle - The Celestial Palace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="knight-theme">
+
+  <div class="header-banner knight-banner">
+    ⚔ 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓱𝓾𝓶𝓫𝓵𝓮 𝓪𝓫𝓸𝓭𝓮 ⚔
+  </div>
+
+  <div class="container">
+    <!-- Main Title Card -->
+    <header class="royal-card knight-card">
+      <h1>Sir Knight's Castle</h1>
+      <p class="subtitle">Guardian of the Deep Sea &amp; Defender of the Queen.</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu">
+      <a href="index.html" class="royal-btn knight-btn">Home 🏰</a>
+      <a href="sanctum.html" class="royal-btn knight-btn">Sanctum of Silents</a>
+      <a href="porcelain.html" class="royal-btn knight-btn">The Porcelain Realm</a>
+      <a href="rose.html" class="royal-btn knight-btn">The Rose Wing</a>
+      <a href="pearl.html" class="royal-btn knight-btn">The Pearl Wing</a>
+      <a href="reverie.html" class="royal-btn knight-btn">The Reverie Tower</a>
+      <a href="nerithian.html" class="royal-btn knight-btn">The Nerithian Dimension</a>
+      <a href="gossamer.html" class="royal-btn knight-btn">The Gossamer Court</a>
+      <a href="alonia.html" class="royal-btn knight-btn">The Castle of Alonia</a>
+      <a href="ambrosia.html" class="royal-btn knight-btn">The Ambrosia Realm</a>
+      <a href="knight.html" class="royal-btn knight-btn">Sir Knight's Castle</a>
+      <a href="jester.html" class="royal-btn knight-btn">The Royal Jester's Corner</a>
+    </nav>
+
+<!-- Floating Corner Decorations -->
+<img src="https://github.com/The-BunBun/The-Celestial-Palace/releases/download/v1.0.2/pure-nail.png" alt="Left Decor" class="corner-decor top-left">
+<img src="https://i.redd.it/65zjeibhw85b1.png" alt="Right Decor" class="corner-decor top-right">
+
+    <!-- Main Knight Content -->
+    <main class="royal-card knight-card">
+      <h2>The Knight's Quarters</h2>
+      <p>High above the royal tides stands the fortress of the realm's bravest knight.</p>
+      
+      <!-- Photo Frame -->
+      <div class="knight-frame">
+        <img src="YOUR-IMAGE-LINK-HERE.jpg" alt="Knight Portrait">
+        <p style="margin: 8px 0 0 0; font-size: 0.85rem; color: #f5d77f;">✨ Champion of the Deep ✨</p>
+      </div>
+
+      <div class="rose-divider">⚔️ 🌊 ⚔️</div>
+
+      <!-- THE QUEEN'S POST BOARD SECTION -->
+      <section class="queens-board">
+        <h3>👑 The Queen's Post Board</h3>
+        <p style="font-size: 0.9rem; margin-bottom: 15px;">Royal decrees, love notes, and memos from the throne:</p>
+        
+        <div class="pinned-notes">
+          <!-- Note 1 -->
+          <div class="note-card">
+            <span class="pin">📌</span>
+            <strong>Decree #1:</strong>
+            <p>You are officially the best knight in all the seven seas. 💖</p>
+          </div>
+
+          <!-- Note 2 -->
+          <div class="note-card">
+            <span class="pin">💌</span>
+            <strong>Date Quest:</strong>
+            <p>Next adventure: Play a new roblox game I found</p>
+          </div>
+
+          <!-- Note 3 -->
+          <div class="note-card">
+            <span class="pin">✨</span>
+            <strong>Reminder:</strong>
+            <p>Don't forget to drink water and get some rest today!</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="rose-divider">⚔️ 🌊 ⚔️</div>
+
+      <!-- Music Player Box -->
+      <div class="music-box knight-music">
+        <p style="margin: 0 0 10px 0; font-family: 'Cinzel', serif; color: #f5d77f; font-size: 0.95rem;">
+          🎶 Enjoy the Randomness 🎶
+        </p>
+        <audio id="bg-music"></audio>
+        <div class="royal-audio-player knight-audio-bar">
+          <button id="play-btn" class="royal-control-btn" title="Play/Pause">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/079/697/651/small_2x/golden-3d-play-media-button-with-embossed-metallic-texture-for-player-ui-png.png" alt="Play" style="height: 35px; width: auto;">
+          </button>
+          <button id="skip-btn" class="royal-control-btn" title="Skip Track">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/079/697/869/small_2x/golden-3d-skip-forward-next-icon-with-embossed-metallic-texture-for-ui-png.png" alt="Skip Track" style="height: 30px; width: auto;">
+          </button>
+          <input type="range" id="progress-bar" value="0" max="100" step="0.1">
+        </div>
+        <div id="now-playing" style="font-size: 0.8rem; margin-top: 5px; font-style: italic; color: #b8d4ff;"></div>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <p style="color: #f5d77f;">Watch out for loose rocks 🪨</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
